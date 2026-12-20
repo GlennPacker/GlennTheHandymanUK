@@ -14,7 +14,7 @@
     "repointing": false,
     "strimming": true,
     "title": "Looks great!",
-    "town": "Saint-Sornin-la-Marche",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": null
   },
@@ -33,7 +33,7 @@
     "repointing": false,
     "strimming": true,
     "title": "Amazing",
-    "town": "Jouac",
+    "town": "",
     "valueForMoney": null,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -52,7 +52,7 @@
     "repointing": false,
     "strimming": true,
     "title": "Fantastic Service",
-    "town": "Blanzac",
+    "town": "",
     "valueForMoney": null,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -71,7 +71,7 @@
     "repointing": false,
     "strimming": false,
     "title": "So helpful! ",
-    "town": "Chateauponsac",
+    "town": "",
     "valueForMoney": null,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -109,13 +109,13 @@
     "repointing": false,
     "strimming": false,
     "title": "Garden",
-    "town": "Saint Pardoux",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "UK": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": false,
     "id": 12,
@@ -128,13 +128,13 @@
     "repointing": false,
     "strimming": true,
     "title": "Hart",
-    "town": "Royère-de-Vassivière",
+    "town": "",
     "valueForMoney": 4,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "UK": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "id": 17719,
@@ -147,13 +147,13 @@
     "repointing": false,
     "strimming": true,
     "title": "Garden maintenance ",
-    "town": "Saint-Sulpice-le-Dunois",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "UK": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "id": 35282,
@@ -183,13 +183,13 @@
     "rating": 5,
     "repointing": false,
     "strimming": false,
-    "title": "My French house",
-    "town": "Cieux",
+    "title": "My house",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": true,
     "gutters": false,
@@ -204,12 +204,12 @@
     "strimming": false,
     "tiling": false,
     "title": "Gutter cleaning",
-    "town": "Janaillat",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -224,7 +224,7 @@
     "strimming": false,
     "tiling": false,
     "title": "Gardening ",
-    "town": "Le Grand-Bourg",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -244,7 +244,7 @@
     "strimming": false,
     "tiling": false,
     "title": "Extremely hard working and conscientious ",
-    "town": "Val-d'Oire-et-Gartempe",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -264,7 +264,7 @@
     "strimming": false,
     "tiling": false,
     "title": "Great gardener",
-    "town": "Glanges",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -324,7 +324,7 @@
     "strimming": true,
     "tiling": false,
     "title": "Strimming",
-    "town": "Magnac-Laval",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -367,7 +367,7 @@
     "strimming": false,
     "tiling": false,
     "title": "Garden maintenance ",
-    "town": "Glanges",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -394,27 +394,6 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
-    "gardening": true,
-    "generalMaintenance": false,
-    "gutters": false,
-    "id": 323234,
-    "message": "I met Mr. Packer via email as I purchased a house in France while still being in the United States. He was cordial helpful and considerate, and willing to help me tackle my garden. He was absolutely gracious and helping me figure out the waste management system of my village where my house is located. His work was outstanding and my garden looks completely cleaned out and ready for a whole new fresh look. I am continuing my work with Mr. Packer  to paint the entire interior of my house and he equally helped me with the shipment of my paint so I could do my rehab for miles away. I recommend him highly.!",
-    "name": "Danielle Dronet",
-    "other": false,
-    "painting": false,
-    "pleaseSpecify": "",
-    "powerWashing": false,
-    "rating": 5,
-    "repointing": false,
-    "strimming": true,
-    "tiling": false,
-    "title": "Fabulous Garden Clean Out ",
-    "town": "Chénérailles",
-    "valueForMoney": 5,
-    "wouldYouUseThemAgain": "Yes"
-  },
-  {
     "department": "Charente",
     "gardening": false,
     "generalMaintenance": false,
@@ -431,12 +410,12 @@
     "strimming": false,
     "tiling": false,
     "title": "Great Service",
-    "town": "Montembœuf",
+    "town": "",
     "valueForMoney": 4,
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -452,7 +431,7 @@
     "strimming": false,
     "tiling": false,
     "title": "An excellent experience",
-    "town": "Marsac",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -546,7 +525,7 @@
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -565,13 +544,13 @@
     "studWalls": false,
     "tiling": false,
     "title": "Excellent and efficient gardening work",
-    "town": "Marsac",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": true,
     "gutters": false,
@@ -590,7 +569,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Solution found",
-    "town": "St Sébastien ",
+    "town": "",
     "valueForMoney": 4,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -602,7 +581,7 @@
     "gutters": false,
     "id": 794230,
     "installations": false,
-    "message": "Working with Glenn and team is really one of the best experiences I have had in France. Glenn has done different types of jobs at my house. The best part is that the work continues, even when I am not present and he keep constant communication. I also have some budget and planning constraints... Glenn always manages to accommodate the planning of works to limit my costs and time. I am also planning to use their services for works in the future. Highly recommended.",
+    "message": "Working with Glenn and team is really one of the best experiences I have had. Glenn has done different types of jobs at my house. The best part is that the work continues, even when I am not present and he keep constant communication. I also have some budget and planning constraints... Glenn always manages to accommodate the planning of works to limit my costs and time. I am also planning to use their services for works in the future. Highly recommended.",
     "name": "Akula",
     "other": false,
     "painting": false,
@@ -615,7 +594,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Professional and Friendly",
-    "town": "Val D'Oire Et Gartempe",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -640,13 +619,13 @@
     "studWalls": false,
     "tiling": false,
     "title": "Thank You So Much!",
-    "town": "Lacelle",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -665,7 +644,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "A job well done",
-    "town": "Bourganeuf ",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -690,7 +669,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Cat proof fencing",
-    "town": "Bussiere poitevine",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -740,7 +719,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Quality work, reliable and impeccably friendly!",
-    "town": "Bellac",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -765,7 +744,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Gardening",
-    "town": "St Junien",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -790,7 +769,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Tough assignment",
-    "town": "Lussac-les-Eglises",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -815,14 +794,14 @@
     "studWalls": false,
     "tiling": false,
     "title": "Metal Door fly screen",
-    "town": "Bussière Poitevine ",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
   {
     "UK": false,
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": false,
     "gutters": false,
@@ -841,7 +820,7 @@
     "studWalls": false,
     "tiling": true,
     "title": "Very good service ",
-    "town": "Gueret",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -854,7 +833,7 @@
     "gutters": false,
     "id": 1122674,
     "installations": false,
-    "message": "Glenn has done garage clearing/dechetterie runs for me and garden clearance by way of removing overgrown alive and also dead conifers and bramble infested hedging. He's hard working and very accommodating and I'd definitely recommend him.",
+    "message": "Glenn has done garage clearing/tip runs for me and garden clearance by way of removing overgrown alive and also dead conifers and bramble infested hedging. He's hard working and very accommodating and I'd definitely recommend him.",
     "name": "Kristina Rogers",
     "other": false,
     "painting": false,
@@ -866,8 +845,8 @@
     "strimming": false,
     "studWalls": false,
     "tiling": false,
-    "title": "",
-    "town": "Lussac-les-Eglises",
+    "title": "Clearance work",
+    "town": "",
     "valueForMoney": 4,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -893,7 +872,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Handyman",
-    "town": "Le Dorat",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   },
@@ -945,7 +924,7 @@
     "studWalls": false,
     "tiling": false,
     "title": "Repointing and associated repairs",
-    "town": "Arnac la Poste",
+    "town": "",
     "valueForMoney": 5,
     "wouldYouUseThemAgain": "Yes"
   }

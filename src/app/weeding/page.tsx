@@ -1,3 +1,4 @@
+import ContactCTA from "@/components/contactCTA/contactCTA";
 import styles from "./weeding.module.css";
 import Reviews from "@/components/reviews/Reviews";
 import VideoComponent from "@/components/videoComponent/VideoComponent";
@@ -22,16 +23,27 @@ export default function Weeding() {
           </div>
 
           <div>
-            <h1>Weeding Service</h1>
+            <h1>Weeding Services</h1>
 
-            <p>Weeds can quickly take over flower beds, borders, paths and other areas around your garden, particularly during the warmer months. Keeping on top of them helps maintain a tidy garden and gives your plants more room to grow.</p>
+            <h2>Garden Weeding & Weed Removal</h2>
 
-            <p>I provide practical weeding services throughout Haute-Vienne, Creuse and Indre, helping homeowners keep unwanted growth under control and their gardens looking cared for.</p>
+            <p>Weeds can quickly take over garden beds, borders and paved areas if left unattended. Glenn The Handyman provides garden weeding services to help homeowners keep their outdoor spaces tidy and manageable in Warminster and the surrounding areas.</p>
 
-            <h3>Garden Beds & Borders</h3>
+            <p>Whether you need a one-off garden tidy-up or help clearing established weeds from neglected areas, I can help remove unwanted growth and get your garden back under control.</p>
 
-            <p>Weeds growing amongst flowers, shrubs and other plants can be difficult to keep under control. I can remove unwanted growth from garden beds and borders, working around existing plants and taking care not to disturb them unnecessarily.</p>
+            <h2>Garden Beds & Borders</h2>
 
+            <p>Weeds growing through flower beds and borders can make a garden look untidy and compete with plants for space. I undertake weeding in garden beds and borders, removing unwanted growth and clearing areas around existing plants.</p>
+
+            <p>Weeding work can include:</p>
+
+            <ul>
+              <li>Removing weeds from flower beds and borders</li>
+              <li>Clearing established and overgrown weeds</li>
+              <li>Removing unwanted vegetation around plants and shrubs</li>
+              <li>Clearing weeds from gravel and decorative stone areas</li>
+              <li>General garden bed and border tidying</li>
+            </ul>
             <div className={styles.gardenImageContainer}>
               <img
                 src="/gardening/Weeding-Service-Before.png"
@@ -54,10 +66,12 @@ export default function Weeding() {
                 alt="Weeding Service (after)"
               />
             </div>
+            <h2>Weed Removal from Paths & Paved Areas</h2>
 
-            <h3>Paths, Patios & Gravel Areas</h3>
+            <p>Weeds often find their way into gaps between paving slabs, along paths, driveways and around patios. I can help clear unwanted growth from these areas to leave them looking tidier.</p>
 
-            <p>Weeds often find their way into paving joints, gravel driveways, paths and patio areas. I can remove unwanted growth from these areas to keep them tidier and easier to maintain.</p>
+            <p>This can include removing weeds from paving joints, gravel paths, patio edges and other hard-surfaced areas around your property.</p>
+
             <div className={styles.gardenImageContainer}>
               <img
                 src="/gardening/weeding-patio-before.jpg"
@@ -81,10 +95,11 @@ export default function Weeding() {
               />
             </div>
 
-            <h3>Weed Prevention & Suppression</h3>
+            <h2>Weed-Retardant Membranes & Materials</h2>
 
-            <p>Removing weeds is only part of the job. Where appropriate, laying weed-suppressing materials can help reduce future weed growth and make garden maintenance easier.</p>
-            <p>I can prepare suitable areas and lay weed-control membranes, landscape fabric and other weed-suppressing materials beneath gravel, bark or decorative stone. These materials can be particularly useful in garden borders, pathways and areas where you want to limit ongoing maintenance.</p>
+            <p>Laying weed-retardant materials can help reduce unwanted weed growth in garden beds and other areas. I can help prepare suitable areas and install weed-control membranes and other weed-retardant materials.</p>
+
+            <p>This can be useful when creating new planting areas, covering sections of ground or preparing spaces for gravel, bark or decorative stone.</p>
 
             <div className={styles.gardenImageContainer}>
               <img
@@ -109,20 +124,29 @@ export default function Weeding() {
               />
             </div>
 
-            <h3>Keeping Weeds Under Control</h3>
+            <h3>Weed Prevention & Suppression</h3>
 
-            <p>Weeding is often easier to manage when tackled regularly rather than waiting until unwanted growth becomes established. I can help with one-off visits or occasional maintenance to keep weeds under control throughout the growing season.</p>
+            <p>Removing weeds is only part of the job. Where appropriate, laying weed-suppressing materials can help reduce future weed growth and make garden maintenance easier.</p>
+            <p>I can prepare suitable areas and lay weed-control membranes, landscape fabric and other weed-suppressing materials beneath gravel, bark or decorative stone. These materials can be particularly useful in garden borders, pathways and areas where you want to limit ongoing maintenance.</p>
 
-            <h3>Weeding for Holiday Homes & Second Homes</h3>
+            <h2>Clearing Overgrown Areas</h2>
 
-            <p>If you own a property in France but don't live here all year, weeds can quickly become a problem while you're away. I can help keep garden beds, borders and paths tidy between your visits, so you don't return to a garden that needs several days of attention.</p>
+            <p>When weeds and unwanted growth have been left to spread, clearing an area can make a big difference to the appearance and usability of a garden.</p>
 
-            <h3>Get in Touch</h3>
+            <p>I can help tackle overgrown beds, neglected borders and areas where weeds have become established, leaving the space tidier and easier to maintain.</p>
 
-            <p>If your garden needs some attention, get in touch to discuss your weeding requirements. I can arrange a visit to see what's needed and provide an estimate for the work.</p>
 
-            <p>Weeding services throughout Haute-Vienne, Creuse and Indre.</p>
+            <h2>Weeding Services in Warminster & Surrounding Areas</h2>
 
+            <p>Glenn The Handyman provides weeding services in Warminster, Bath, Trowbridge, Westbury, Salisbury and the surrounding towns and villages.</p>
+
+            <p>Whether you need a small area cleared or several garden beds and borders brought back under control, get in touch to discuss the work and arrange a quotation.</p>
+
+            <h2>Get a Weeding Quote</h2>
+
+            <p>Need help getting weeds under control? Contact Glenn The Handyman to discuss your garden and the work required.</p>
+
+            <ContactCTA />
           </div>
           <div className={styles.videoDivSmall}>
             <VideoComponent

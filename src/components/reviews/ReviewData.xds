@@ -115,7 +115,7 @@
   },
   {
     "UK": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": false,
     "id": 12,
@@ -134,7 +134,7 @@
   },
   {
     "UK": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "id": 17719,
@@ -188,7 +188,7 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": true,
     "gutters": false,
@@ -208,7 +208,7 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -392,7 +392,7 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -434,7 +434,7 @@
     "wouldYouUseThemAgain": "Yes"
   },
   {
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -544,7 +544,7 @@
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,
@@ -569,7 +569,7 @@
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": false,
     "generalMaintenance": true,
     "gutters": false,
@@ -644,7 +644,7 @@
   },
   {
     "customMadeGates": false,
-    "department": "Creuse",
+    "department": "",
     "gardening": true,
     "generalMaintenance": false,
     "gutters": false,

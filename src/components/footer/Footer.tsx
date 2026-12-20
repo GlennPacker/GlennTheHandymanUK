@@ -5,7 +5,7 @@ export default function Footer() {
     <div className={styles.footerContainer}>
       <div className={`${styles.footer} mx-auto`}>
         <div>
-          <strong>Phone:</strong> <a href="tel:+33770262089" className={styles.nolink}>+33 7 70 26 20 89 </a><br />
+          <strong>Phone:</strong> <a href="tel:+33770262089" className={styles.nolink}>07568 400965 </a><br />
           <strong>Email:</strong> glenn@glennthehandyman.eu
         </div>
 
@@ -37,17 +37,7 @@ export default function Footer() {
         </div>
 
         <div className="text-right">
-          <a href="/siret" className={styles.a} >
-            <strong>Siren:</strong> 101383834
-          </a>
-          <br />
-          <a href="/rib" className={styles.a} >
-            <strong>Rib</strong>
-          </a>
-          <br />
-          <a href="/MentionsLegales" className={styles.a} >
-            Mentions légales
-          </a>
+          <p>&copy; {new Date().getFullYear()} Glenn The Handyman. All rights reserved.</p>
         </div>
       </div>
     </div>

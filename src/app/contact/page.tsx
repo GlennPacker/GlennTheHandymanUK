@@ -5,7 +5,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: 'Contact | Glenn The Handyman',
-  description: 'Getting in contact with Glenn The Handyman for property maintenance, gardening, repairs and home improvements in Haute-Vienne, Creuse and Indre.',
+  description: 'Getting in contact with Glenn The Handyman for property maintenance, repairs and home improvements in Warminster, Bath, Trowbridge, Westbury and Salisbury. Contact Glenn The Handyman for a quote.',
 }
 
 export default function Contact() {
@@ -32,7 +32,7 @@ export default function Contact() {
                 <div>glenn@glennthehandyman.eu</div>
                 <div><strong>Phone:</strong></div>
                 <div>
-                  <span className="pr-2">+33 7 70 26 20 89</span>
+                  <span className="pr-2">07568 400965 </span>
                   <Button
                     href="https://calendly.com/vue-du-vallon"
                     target="_blank"

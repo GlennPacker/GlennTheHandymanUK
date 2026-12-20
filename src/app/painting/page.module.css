@@ -11,14 +11,6 @@
   margin-bottom: 1rem;
 }
 
-@media (min-width: 1430px) {
-  .videoParaLayout {
-    display: grid;
-    grid-template-columns: 1fr 300px;
-    gap: 10px;
-  }
-}
-
 @media (max-width: 1427px) {
   .videoContainer {
     display: block;

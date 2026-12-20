@@ -302,12 +302,13 @@ const ReviewForm = () => {
 
         <Form.Group className="mb-3" controlId="department">
           <Form.Label>Department</Form.Label>
-          <Form.Select {...register("department", { required: "Department is required" })}>
-            <option value="Charente">Charente</option>
-            <option value="Correze">Correze</option>
-            <option value="Creuse">Creuse</option>
-            <option value="Haute Vienne">Haute Vienne</option>
-            <option value="Indre">Indre</option>
+          <Form.Select {...register("department", { required: "County is required" })}>
+            <option value="East Sussex">East Sussex</option>
+            <option value="Gloucestershire">Gloucestershire</option>
+            <option value="Hampshire">Hampshire</option>
+            <option value="Somerset">Somerset</option>
+            <option value="West Sussex">West Sussex</option>
+            <option value="Wiltshire">Wiltshire</option>
           </Form.Select>
           {errors.department && (
             <Form.Text className="text-danger">

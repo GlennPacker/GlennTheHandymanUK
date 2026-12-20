@@ -6,21 +6,16 @@ import styles from "./nav.module.css";
 import { headers } from 'next/headers';
 
 const links = [{
-  href: 'repointing',
-  text: 'Repointing',
-  unavailableFrance: true
+  href: 'gutters',
+  text: 'Gutters',
 },
 {
-  href: '/gardening',
-  text: 'Gardening'
+  href: '/painting',
+  text: 'Painting & Decorating'
 },
 {
-  href: '/strimming',
-  text: 'Clearance'
-},
-{
-  href: 'installations',
-  text: 'Installations'
+  href: '/tiling',
+  text: 'Tiling',
 },
 {
   href: '/services',

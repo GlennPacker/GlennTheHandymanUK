@@ -7,10 +7,10 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: 'Painting Services | Glenn The Handyman',
-  description: 'Professional painting services.',
+  description: 'Interior and exterior painting services for homes and rental properties in Warminster, Bath, Trowbridge, Westbury and Salisbury.',
 }
 
-const gallery = [1, 2, 3, 4, 7].map(i => ({
+const gallery = [1, 2, 3, 4, 5, 6, 7, 8].map(i => ({
   src: `/painting/${i}.jpg`,
   alt: 'Painting'
 }));
@@ -21,48 +21,68 @@ export default function PropertyServices() {
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={`${styles.contentLayout} mx-auto`}>
           <div className={styles.layout}>
-            <div className={styles.videoParaLayout}>
-              <div>
-                <h1>Handyman Painting Services</h1>
-                <h3>Affordable, reliable painting for homes across Haute-Vienne &amp; Creuse</h3>
-                <p>
-                  A fresh coat of paint can transform your space, and I make the process simple, affordable, and stress-free. Whether you need a single room refreshed, touch-ups around the house, or your home's exterior brightened up, I provide professional-quality results with the personal touch of a local handyman.
-                </p><h2>Exterior Painting</h2>
-                <p>
-                  Boost your curb appeal and protect your property with durable, weather-resistant finishes.
-                </p>
-                <ul>
-                  <li>Shutters, trim, and entry doors</li>
-                  <li>Decks, fences, and railings</li>
-                  <li>Touch-ups</li>
-                </ul>
+            <h1>Painting Services</h1>
 
-              </div>
-            </div>
+            <h2>Interior & Exterior Painting</h2>
 
+            <p>Looking to freshen up your home with a new coat of paint? Glenn The Handyman provides interior and exterior painting services for homeowners and landlords across the local area.</p>
+
+            <p>Whether you want to repaint a single room, refresh tired walls and ceilings or give the outside of your property a new look, I can help with painting projects of different sizes.</p>
+
+            <p>From initial preparation through to the final coat, I take care to achieve a neat, consistent finish and leave your home clean and tidy.</p>
 
             <h2>Interior Painting</h2>
-            <p>
-              Transform your living space with smooth, even finishes that make your home feel brand new. I take care of all the prep work, painting, and cleanup so you can relax and enjoy the results.
-            </p>
+
+            <p>A fresh coat of paint can make a real difference to the appearance of a room. I undertake interior painting projects throughout the home, including individual rooms, hallways, staircases and larger areas.</p>
+
+            <p>Interior painting services include:</p>
+
             <ul>
-              <li>Walls, ceilings, and doors</li>
-              <li>Trim, baseboards, and molding</li>
-              <li>Accent walls &amp; touch-ups</li>
-              <li>Minor drywall repair and priming before painting</li>
+              <li>Walls and ceilings</li>
+              <li>Bedrooms and living rooms</li>
+              <li>Kitchens and bathrooms</li>
+              <li>Hallways, landings and staircases</li>
+              <li>Doors, frames and skirting boards</li>
+              <li>Window frames and interior woodwork</li>
             </ul>
 
-            <h2>Why Homeowners Choose My Painting Services</h2>
+            <h2>Exterior Painting</h2>
+
+            <p>Exterior painting helps keep the outside of your property looking presentable and well maintained. I undertake a range of exterior painting work, from refreshing existing painted surfaces to giving previously painted areas a new finish.</p>
+
+            <p>Exterior painting services include:</p>
+
             <ul>
-              <li><strong>Local and dependable</strong> - I serve homeowners across both departments</li>
-              <li><strong>Professional results</strong> - Careful prep and long-lasting finishes</li>
-              <li><strong>Affordable pricing</strong> - Quality without contractor-level costs</li>
-              <li><strong>Personal service</strong> - You deal directly with me, from start to finish</li>
+              <li>Exterior walls and masonry</li>
+              <li>Doors and window frames</li>
+              <li>Fascias and exterior woodwork</li>
+              <li>Fences and gates</li>
+              <li>Other previously painted exterior surfaces</li>
             </ul>
-            <h2>Let's Get Started</h2>
-            <p>
-              Ready to refresh your home with a new coat of paint? Get in touch today for a free estimate and let's make your project a success.
-            </p>
+
+            <h2>Preparation & Woodwork Painting</h2>
+
+            <p>Good preparation is an important part of achieving a satisfactory paint finish. Before painting, surfaces need to be assessed and prepared appropriately to help the paint adhere and produce an even result.</p>
+
+            <p>Preparation can include filling minor imperfections, sanding, removing loose or flaking paint and applying suitable primers where required.</p>
+
+            <p>I also undertake painting of interior and exterior woodwork, including doors, frames, skirting boards, window frames, fences and gates.</p>
+
+            <h2>Painting Services for Homes & Rental Properties</h2>
+
+            <p>Whether you are refreshing your own home, preparing a property for new tenants or simply catching up on some overdue painting, I can help with individual rooms and larger projects.</p>
+
+            <p>I work directly with homeowners and landlords, providing a straightforward service from the initial enquiry through to completion.</p>
+
+            <h2>Painting in Warminster & Surrounding Areas</h2>
+
+            <p>Glenn The Handyman provides painting services in Warminster, Bath, Trowbridge, Westbury, Salisbury and the surrounding towns and villages.</p>
+
+            <p>If you have a painting project in mind, get in touch to discuss the work and arrange a quotation.</p>
+
+            <h2>Get a Painting Quote</h2>
+
+            <p>Thinking about repainting your home or property? Contact Glenn The Handyman to discuss your requirements.</p>
 
 
           </div>

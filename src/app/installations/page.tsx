@@ -2,10 +2,11 @@ import { Gallery } from "@/components/gallery/Gallery";
 import styles from "./page.module.css";
 import Reviews from "@/components/reviews/Reviews";
 import { Metadata } from "next";
+import ContactCTA from "@/components/contactCTA/contactCTA";
 
 export const metadata: Metadata = {
-  title: 'Installation Services in France | Glenn The Handyman',
-  description: 'Professional installation services in France, including garden building assembly, pool installation, and other home improvement projects across Haute-Vienne, Creuse & Indre.',
+  title: 'Kit Assembly & Installation | Glenn The Handyman',
+  description: 'Indoor and outdoor kit assembly including kitchens, bathrooms, flat-pack furniture, sheds, gazebos and ponds in Warminster and surrounding areas.',
 }
 
 const gallery = ['installations', 'pool', 'poly-tunnel'].map(i => ({
@@ -20,77 +21,84 @@ export default function Gardening() {
         <div className={styles.layout}>
           <div className={styles.contentLayout}>
             <div >
-              <h1>Kit Assembly & Installations</h1>
-              <h3>Assembly and Installation of Home and Garden Kits in Haute-Vienne, Creuse & Indre</h3>
+              <h1>Kit Assembly & Installation</h1>
 
-              <p>Many home and garden products are supplied as kits that need assembling and installing before they can be used. From garden buildings and outdoor structures to furniture and other supplied equipment, putting everything together can take considerable time and often requires more than just following the instructions.</p>
-              <p>I undertake kit assembly and installation for a range of home and garden products, helping with projects from smaller items to larger structures. Whether you've already purchased a kit or are planning to buy one and need help with the installation, I can discuss the work involved and arrange a visit where necessary.</p>
+              <h2>Indoor & Outdoor Kit Installation</h2>
 
-              <h2>Garden Buildings and Outdoor Structures</h2>
-              <p>
-                Garden buildings and outdoor structures often arrive in kit form with multiple components, fixings and detailed assembly instructions. Depending on the size and type of kit, installation can involve assembling the main structure, fitting panels, securing components and making sure everything is properly put together.
-              </p>
+              <p>Have you purchased a kit that needs assembling and installing? Glenn The Handyman provides kit assembly and installation services for homeowners and property owners in Warminster and the surrounding areas.</p>
 
-              <p>I can help with the assembly of a range of outdoor structures, including:</p>
+              <p>From kitchen and bathroom units to flat-pack furniture, garden buildings and swimming pool kits, I can help with assembling and installing a wide range of supplied products.</p>
+
+              <p>Whether it's a single item or a larger installation project, get in touch to discuss what you have purchased and the work involved.</p>
+
+              <h2>Kitchen Kit Installation</h2>
+
+              <p>Many kitchen units and storage solutions are supplied as flat-pack kits that need assembling and fitting. I can help with installing a variety of kitchen products and units.</p>
+
               <ul>
-                <li>Garden sheds and storage buildings</li>
-                <li>Summerhouses and garden rooms</li>
+                <li>Flat-pack kitchen unit assembly</li>
+                <li>Wall and base unit installation</li>
+                <li>Kitchen cupboards and storage units</li>
+                <li>Kitchen island and breakfast bar kits</li>
+                <li>Kitchen shelving and storage solutions</li>
+              </ul>
+
+              <h2>Bathroom Kit Installation</h2>
+
+              <p>Bathroom furniture and storage kits are a practical way to update your bathroom. I undertake assembly and installation of supplied bathroom units and products.</p>
+
+              <ul>
+                <li>Bathroom vanity units</li>
+                <li>Bathroom cabinets and storage</li>
+                <li>Bathroom furniture kits</li>
+                <li>Shower enclosures and screens</li>
+                <li>Bathroom shelving and accessories</li>
+              </ul>
+
+              <h2>Flat-Pack Furniture Assembly</h2>
+
+              <p>Flat-pack furniture can be time-consuming to assemble, particularly larger or more complicated items. I provide assembly and fitting services to get your new furniture put together and ready to use.</p>
+
+              <ul>
+                <li>Wardrobes and bedroom furniture</li>
+                <li>Beds and bedside cabinets</li>
+                <li>Desks and office furniture</li>
+                <li>Bookcases and shelving units</li>
+                <li>Living room furniture</li>
+                <li>Storage units and cupboards</li>
+              </ul>
+
+              <h2>Outdoor Kit Installation</h2>
+
+              <p>Many outdoor products are supplied as kits requiring assembly and installation. I can help with a range of garden and outdoor installations, from storage buildings to leisure and recreational equipment.</p>
+
+              <ul>
+                <li>Garden sheds</li>
+                <li>Summerhouses</li>
                 <li>Gazebos and pergolas</li>
-                <li>Poly-tunnels</li>
-                <li>Porches and covered structures</li>
-                <li>Pools</li>
-                <li>Other supplied garden building kits</li>
+                <li>Swimming pool kits</li>
+                <li>Garden storage buildings</li>
+                <li>Outdoor furniture and equipment</li>
+                <li>Porches and other supplied outdoor structures</li>
               </ul>
 
-              <p>
-                The requirements vary considerably between products, so it's useful to know the make, model and size of the kit before arranging the work.
-              </p>
+              <h2>Other Kit Assembly & Installation</h2>
 
-              <h3>Swimming Pools and Pool Kits</h3>
-              <p>
-                Many above-ground swimming pools are supplied with everything needed for assembly, but setting them up can be a time-consuming job, particularly with larger models.
-              </p>
-              <p>
-                I undertake assembly and installation of supplied swimming pool kits, including assembling the pool structure and fitting the components provided as part of the kit. The work required depends on the type of pool, its size and the installation instructions supplied by the manufacturer.
-              </p>
-              <p>
-                If you've purchased a pool and need help putting it together, get in touch with the details and I'll be able to discuss what's involved.
-              </p>
+              <p>Alongside indoor furniture and outdoor structures, I can help with other supplied products that require assembly and installation around your home and garden.</p>
 
+              <p>If you've purchased a kit that needs putting together or fitting, get in touch to discuss the product and installation requirements.</p>
 
-              <h2>Indoor Kit Assembly</h2>
-              <p>
-                Kit assembly isn't limited to the garden. I can also help with a variety of indoor items supplied for assembly, including furniture, storage units and other household products.
-              </p>
-              <p>
-                This may include assembling flat-pack furniture, putting together supplied components, fitting items in place and completing the associated assembly work. If you've purchased something that needs putting together or installing and don't want to tackle it yourself, feel free to get in touch.
-              </p>
+              <h2>Kit Assembly & Installation in Warminster & Surrounding Areas</h2>
 
-              <h3>Kitchen and Bathroom Installations</h3>
-              <p>Kitchen and bathroom installations can involve a considerable amount of work, from assembling and fitting units to installing the various components that make up the finished room. Whether it's a complete new kitchen, a bathroom renovation or replacing existing units, I can take care of the work from start to finish.</p>
-              <p>This includes assembling and fitting kitchen and bathroom units, worktops, storage, fittings and other associated items as part of the installation. If you're planning a new kitchen or bathroom, or simply looking to replace or update what's already there, I can help with the project and take care of the work involved.</p>
+              <p>Glenn The Handyman provides indoor and outdoor kit assembly and installation services in Warminster, Bath, Trowbridge, Westbury, Salisbury and the surrounding towns and villages.</p>
 
-              <h3>Preparing for Installation</h3>
-              <p>Before arranging an installation, it's useful to have the kit details available. This helps establish the size of the job, the components involved and whether any additional preparation is needed before assembly can begin.</p>
-              <p>If possible, send me:</p>
-              <ul>
-                <li>The make and model of the kit, or a link to the product</li>
-                <li>The dimensions of the item or structure</li>
-                <li>Photographs of the area where it will be installed</li>
-                <li>Details of any preparation already completed</li>
-                <li>Any specific requirements relating to the installation</li>
-              </ul>
+              <p>Contact me to discuss what you have purchased and arrange a quotation.</p>
 
-              <p>For larger outdoor structures, the location and ground conditions can be particularly important. Some kits may require a prepared base or other groundwork before assembly can begin.</p>
+              <h2>Get an Installation Quote</h2>
 
-              <h2>Kit Installations for Second Homes</h2>
-              <p>If you own a property in France but don't live here all year, arranging the assembly or installation of items you've purchased can be difficult when you're not on site.</p>
-              <p>I can arrange to undertake installation work while you're away, keeping you informed of the arrangements and progress. Where appropriate, I can send photographs of the completed installation so you can see the finished work without needing to be present.</p>
-              <p>This can be particularly useful when preparing a property for the summer, installing garden equipment or getting a holiday home ready for use.</p>
+              <p>Have a kit that needs assembling or installing? Contact Glenn The Handyman to discuss your requirements.</p>
 
-              <h2>Have a Kit That Needs Installing?</h2>
-              <p>If you've purchased a kit that needs assembling or have something planned for your home or garden, get in touch. Send me the product details or a link along with a few photographs of the installation area, and I can take a look at what's involved and arrange a quote.</p>
-              <p>I undertake kit assembly and installation throughout Haute-Vienne, Creuse and Indre.</p>
+              <ContactCTA />
             </div>
 
             <div className={styles.beforeAndAfterGrid}>

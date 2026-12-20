@@ -2,11 +2,19 @@ import styles from "./page.module.css";
 import { BeforeAndAfter } from "@/components/beforeAndAfter/BeforeAndAfter";
 import Reviews from "@/components/reviews/Reviews";
 import { Gallery } from "@/components/gallery/Gallery";
+import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
+import ContactCTA from "@/components/contactCTA/contactCTA";
 
 const gallery = [1, 2, 3, 4, 5, 6].map(i => ({
   src: `/tiling/${i}.jpg`,
   alt: 'Tiling'
 }));
+
+export const metadata: Metadata = {
+  title: 'Tiling Services | Glenn The Handyman',
+  description: 'Professional tiling services for bathrooms, kitchens, and other areas in Warminster, Bath, Trowbridge, Westbury and Salisbury.',
+}
+
 
 export default function PropertyServices() {
   return (
@@ -14,95 +22,76 @@ export default function PropertyServices() {
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={`${styles.contentLayout} mx-auto`}>
           <div className={styles.layout}>
-            <div>
-              <h1>Tiling Services</h1>
+            <h1>Tiling Services</h1>
 
-              <p>
-                Whether you're updating a bathroom, refreshing a kitchen, or laying a new tiled floor, Vue Du Vallon Handyman provides a professional tiling service with a high-quality finish. From replacing a few damaged tiles to completing a full room, I take pride in delivering neat, accurate workmanship that will stand the test of time.
-              </p>
-            </div>
-            <div>
-              <h3>
-                Professional Tiling Services
-              </h3>
-              <p>
-                Tiles are a practical, durable, and stylish choice for many areas of the home. Correct preparation and installation are essential to achieving a long-lasting finish, and I take care to ensure every project is completed to a high standard.
-              </p>
-              <p>I offer tiling services for:</p>
-              <ul>
-                <li>
-                  Bathrooms and shower areas
-                </li>
-                <li>
-                  Kitchen splashbacks
-                </li>
-                <li>
-                  Kitchen and utility room floors
-                </li>
-                <li>
-                  Hallways and entrances
-                </li>
-                <li>
-                  Conservatories
-                </li>
-                <li>
-                  Feature walls
-                </li>
-                <li>
-                  Small repairs and replacement of damaged tiles
-                </li>
-              </ul>
+            <h2>Wall & Floor Tiling</h2>
 
+            <p>Looking to update your kitchen, bathroom or another area of your home? Glenn The Handyman provides wall and floor tiling services for homeowners and landlords across the local area.</p>
 
-              <h3>Why Choose Vue Du Vallon Handyman?</h3>
-              <ul>
-                <li>
-                  Careful preparation for a durable finish
-                </li>
-                <li>
-                  Accurate tile cutting and fitting
-                </li>
-                <li>
-                  Neat, consistent grout lines
-                </li>
-                <li>
-                  Reliable and friendly service
-                </li>
-                <li>
-                  Suitable for small and medium-sized tiling projects
-                </li>
-                <li>
-                  Competitive and transparent pricing
-                </li>
-              </ul>
-              <p>
-                Every job is completed with attention to detail, ensuring the finished result looks great and performs well for years to come.
-              </p>
+            <p>Whether you're tiling a small area, updating an existing room or completing part of a larger home improvement project, I can help with a range of domestic tiling work.</p>
 
-              <h2>My Tiling Process</h2>
-              <ol>
-                <li>
-                  <strong>Consultation and Assessment</strong>
-                  <p>I discuss your project, inspect the area, and provide advice on tile layout, materials, and finishes.</p>
-                </li>
+            <p>From preparing surfaces and setting out tiles to cutting, fitting and grouting, I take care to achieve a neat and consistent finish.</p>
 
-                <li>
-                  <strong>Tile Installation</strong>
-                  <p>Tiles are carefully measured, cut, and laid using quality adhesives to achieve a precise, even finish.</p>
-                </li>
+            <h2>Wall Tiling</h2>
 
-                <li>
-                  <strong>Grouting and Finishing</strong>
-                  <p>Once the adhesive has cured, grout is applied, joints are finished neatly, and the tiled surface is cleaned.</p>
-                </li>
+            <p>Wall tiles are a practical and attractive choice for many areas of the home. I undertake wall tiling projects in kitchens, bathrooms and other suitable areas.</p>
 
-                <li>
-                  <strong>Final Inspection</strong>
-                  <p>I check that every tile is securely fitted and the finished work meets a high standard before leaving the area clean and tidy.</p>
-                </li>
-              </ol>
-            </div>
-            Not currently available in France, but if you are in the UK and need a tiling service, please contact me for a free estimate. I look forward to helping you achieve a beautiful tiled finish in your home.
+            <p>Wall tiling services include:</p>
+
+            <ul>
+              <li>Kitchen splashbacks</li>
+              <li>Bathroom walls</li>
+              <li>Shower areas</li>
+              <li>Utility rooms</li>
+              <li>Decorative and feature tiled areas</li>
+            </ul>
+
+            <h2>Floor Tiling</h2>
+
+            <p>Tiled floors are a durable and practical option for many rooms. I undertake domestic floor tiling, helping to update existing spaces or complete new home improvement projects.</p>
+
+            <p>Floor tiling areas include:</p>
+
+            <ul>
+              <li>Kitchens</li>
+              <li>Bathrooms</li>
+              <li>Utility rooms</li>
+              <li>Hallways and entrances</li>
+              <li>Other suitable internal floor areas</li>
+            </ul>
+
+            <h2>Tile Fitting & Finishing</h2>
+
+            <p>A good tiling result depends on careful preparation and accurate fitting. Attention to layout, spacing and cutting helps create a tidy and consistent appearance.</p>
+
+            <p>Tiling work can include:</p>
+
+            <ul>
+              <li>Surface preparation</li>
+              <li>Measuring and setting out</li>
+              <li>Tile cutting and fitting</li>
+              <li>Grouting</li>
+              <li>Finishing edges and corners</li>
+              <li>Replacing individual damaged or missing tiles</li>
+            </ul>
+
+            <h2>Tiling for Homes & Rental Properties</h2>
+
+            <p>Whether you're updating your own home, improving a rental property or completing a renovation, I can help with your tiling requirements.</p>
+
+            <p>I work directly with homeowners and landlords, providing a straightforward service from the initial enquiry through to completion.</p>
+
+            <h2>Tiling in Warminster & Surrounding Areas</h2>
+
+            <p>Glenn The Handyman provides tiling services in Warminster, Bath, Trowbridge, Westbury, Salisbury and the surrounding towns and villages.</p>
+
+            <p>If you're planning a tiling project, get in touch to discuss the work and arrange a quotation.</p>
+
+            <h2>Get a Tiling Quote</h2>
+
+            <p>Thinking about new wall or floor tiles? Contact Glenn The Handyman to discuss your project.</p>
+
+            <ContactCTA />
           </div>
           <div className={styles.beforeAndAfterGrid}>
             <Gallery

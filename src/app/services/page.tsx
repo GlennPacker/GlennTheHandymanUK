@@ -1,109 +1,90 @@
 import Link from "next/link";
 import styles from "./page.module.css";
 import { headers } from 'next/headers';
+import ContactCTA from "@/components/contactCTA/contactCTA";
+import { Metadata } from "next";
 
-const services = [{
-  href: 'gardening',
-  src: `/gardening/garden 2.jpg`,
-  alt: 'gardening',
-  title: 'Gardening',
-  availableFrance: true,
-}, {
-  href: '',
-  src: `/gates/gates category.jpg`,
-  alt: 'custom made gates',
-  title: 'Gates',
-  availableFrance: true,
-}, {
-  href: 'gutters',
-  src: `/gutters/gutters category.jpg`,
-  alt: 'gutter cleaning and repairs',
-  title: 'Gutters'
-},
-{
-  href: 'repointing',
-  src: `/repointing/repointing category.jpg`,
-  alt: 'repointing',
-  title: 'Repointing',
-  availableFrance: false,
-}, {
-  href: 'lawn-mowing-grass-cutting',
-  src: '/gardening/lawn-mowing.jpg',
-  alt: 'mowing',
-  title: 'Mowing and Grass Cutting',
-  availableFrance: true,
-},
-{
-  href: 'installations',
-  src: `/installations/pool.jpg`,
-  alt: 'kit and flatpack installations',
-  title: 'Installations',
-  availableFrance: true
-},
-{
-  href: 'pressure-wash',
-  src: `/pressure-wash/pressure wash category.jpg`,
-  alt: 'pressure wash',
-  title: 'Pressure Wash',
-  availableFrance: true
-}, {
-  href: '',
-  src: `/repairs/repairs.jpg`,
-  alt: 'repairs',
-  title: 'Repairs',
-  availableFrance: true
-},
-{
-  href: 'strimming',
-  src: `/strimming/strimming category.jpg`,
-  alt: 'strimming',
-  title: 'Strimming',
-  availableFrance: true
-}, {
-  href: '',
-  src: `/studwalls/studwall.jpg`,
-  alt: 'stud walls',
-  title: 'Stud walls',
-  availableFrance: false
-}, {
-  href: 'weeding',
-  src: `/gardening/weed-retardant and weeding.jpg`,
-  alt: 'weeding',
-  title: 'Weeds and Prevention',
-  availableFrance: false
-},
-{
-  href: '',
-  src: `/dechetterie/déchèterie.jpg`,
-  alt: 'Déchèterie',
-  title: 'Tip Runs',
-  availableFrance: true
-}];
+const services = [
+  {
+    href: '',
+    src: `/gates/gates category.jpg`,
+    alt: 'custom made gates',
+    title: 'Gates',
+  }, {
+    href: 'gutters',
+    src: `/gutters/gutters category.jpg`,
+    alt: 'gutter cleaning and repairs',
+    title: 'Gutters'
+  },
+  {
+    href: 'repointing',
+    src: `/repointing/repointing category.jpg`,
+    alt: 'repointing',
+    title: 'Repointing',
+  },
+  {
+    href: 'installations',
+    src: `/installations/pool.jpg`,
+    alt: 'kit and flatpack installations',
+    title: 'Installations',
+  },
+  {
+    href: '',
+    src: `/repairs/repairs.jpg`,
+    alt: 'repairs',
+    title: 'Repairs',
+  },
+  {
+    href: '',
+    src: `/studwalls/studwall.jpg`,
+    alt: 'stud walls',
+    title: 'Stud walls',
+  }, {
+    href: 'weeding',
+    src: `/gardening/weed-retardant and weeding.jpg`,
+    alt: 'weeding',
+    title: 'Weeds and Prevention',
+  },
+  {
+    href: '',
+    src: `/dechetterie/déchèterie.jpg`,
+    alt: 'Tip Runs',
+    title: 'Tip Runs',
+  }, {
+    href: 'hedge-cutting',
+    src: `/gardening/hedge-cutting 2.png`,
+    alt: 'hedge cutting and pruning',
+    title: 'Hedge Cutting & Pruning',
+  }
+];
+
+export const metadata: Metadata = {
+  title: 'Handyman Services & Home Improvements | Glenn The Handyman',
+  description: 'Handyman and property maintenance services including painting, plumbing, electrical work, tiling, installations and repairs in Warminster and surrounding areas.',
+}
 
 export default function Services() {
-  const headersList = headers();
-
-  const unavaialbleFrance = headersList.get('host')!.includes('vueduvallon');
-  const servicesFiltered = unavaialbleFrance ? services.filter(s => s.availableFrance) : services;
-
   return (
     <main>
       <div className={`${styles.pageLayout} mx-auto`}>
         <div className={styles.layout}>
-          <h1>More Handyman Services</h1>
-          <h3>A range of practical home improvement, repair and maintenance services across Haute-Vienne, Creuse & Indre</h3>
+
+          <h1>Handyman & Property Maintenance Services</h1>
+
+          <h2>Home Repairs, Improvements & Installations</h2>
 
           <div>
-            <p>
-              I undertake a wide range of work around the home and garden, from general repairs and maintenance to installations, renovations and larger improvement projects.
-            </p>
-            <p>
-              Whether you have something that needs repairing, installing or improving, I can help with a variety of projects, from smaller jobs to more involved work.
-            </p>
+            <p>Glenn The Handyman provides a range of handyman, home improvement and property maintenance services for homeowners and landlords in Warminster and the surrounding areas.</p>
+
+            <p>From general household repairs and painting to plumbing, electrical work, tiling and kit installations, I offer practical help with a variety of jobs around the home.</p>
+
+            <p>Whether you have a single job that needs doing or several projects to work through, get in touch to discuss your requirements.</p>
           </div>
+
+
           <div className={styles.serviceGrid}>
             {
-              servicesFiltered.map(({ href, src, alt, title }) => {
+              services.map(({ href, src, alt, title }) => {
                 return href ?
                   (
                     <a
@@ -141,66 +122,79 @@ export default function Services() {
             }
           </div>
 
-          <div className={styles.caption}>
-            Not all services are available in France due to the French Rules.
-          </div>
-
           <div>
-            <h3>Additional Services</h3>
-            <h4>Kit Assembly and Installation</h4>
-            <p>
-              Assembly and installation of supplied kits for the home and garden, including sheds, summerhouses, gazebos, pergolas, porches and swimming pools. I can help with putting the components together and getting everything installed correctly.
-            </p>
-            <p>
-              <Link href="/installations">Find out more about kit assembly and installation.</Link>
-            </p>
+            <h2 className="pt-3">General Handyman Services</h2>
 
-            <h4>Repointing and Stonework</h4>
-            <p>
-              Repairing worn, loose or damaged mortar in traditional stone walls, along with localised masonry repairs and patching. I work with traditional stone properties, using suitable lime mortar and materials appropriate to the existing stonework.
-            </p>
-            <p>
-              <Link href="/repointing">Find out more about repointing and stonework.</Link>
-            </p>
+            <p>There are always jobs around the home that need attention. I undertake a variety of general repairs, fitting and maintenance work, helping you keep your property in good order.</p>
 
-            <h4>General Repairs and Home Improvements</h4>
-            <p>
-              From fixing damaged items and replacing fittings to tackling those jobs that have been waiting to get done, I undertake a variety of general repairs and improvements around the home.
-            </p>
+            <ul>
+              <li>General household repairs</li>
+              <li>Doors, handles and locks</li>
+              <li>Fixtures and fittings</li>
+              <li>Shelving and picture hanging</li>
+              <li>Minor carpentry and repairs</li>
+              <li>Furniture and flat-pack assembly</li>
+            </ul>
 
-            <h4>Painting and Decorating</h4>
-            <p>
-              Interior painting of walls, ceilings and woodwork, including preparation, filling, sanding and painting. Whether you're refreshing a room or decorating a larger area, I can help with the work from preparation through to completion.
-            </p>
-            <p>
-              <Link href="/painting">Find out more about painting and decorating.</Link>
-            </p>
+            <h2>Painting & Decorating</h2>
 
-            <h4>Gutter Cleaning, Repairs</h4>
-            <p>
-              Cleaning gutters and removing accumulated leaves, moss and other debris, as well as dealing with leaking joints, damaged sections and general guttering repairs.
-            </p>
-            <p>
-              <Link href="/gutters">Find out more about gutter cleaning and repairs.</Link>
-            </p>
+            <p>Interior and exterior painting for homes and rental properties. From refreshing individual rooms to painting doors, woodwork and exterior surfaces, I can help with projects of different sizes.</p>
 
-            <h4>Plasterboarding and Suspended Ceilings</h4>
-            <p>
-              Plasterboard installation for walls and ceilings, including suspended ceiling systems. Suitable for renovations, room improvements and converting existing spaces.
-            </p>
+            <p><a href="/painting">View Painting Services</a></p>
 
+            <h2>Electrical Services</h2>
 
-            <h2>Need Help With a Job Around Your Property?</h2>
+            <p>Electrical installation and repair work for the home, including a range of everyday electrical jobs and fittings.</p>
 
-            <p>
-              If you have a repair, improvement or installation project in mind, get in touch and tell me what you need done. I'm happy to discuss the work and arrange a visit where necessary to assess the job.
-            </p>
+            {/* <p><a href="/electrical">View Electrical Services</a></p> */}
 
-            <p>
-              <Link href="/contact">Contact Glenn The Handyman to discuss your requirements or request a quote.</Link>
-            </p>
+            <h2>Plumbing Services</h2>
 
+            <p>Help with household plumbing, repairs, replacements and installations, covering a range of common plumbing requirements around the home.</p>
 
+            {/* <p><a href="/plumbing">View Plumbing Services</a></p> */}
+
+            <h2>Tiling</h2>
+
+            <p>Wall and floor tiling for kitchens, bathrooms and other areas of the home. Services include tile fitting, cutting, grouting and finishing.</p>
+
+            <p><a href="/tiling">View Tiling Services</a></p>
+
+            <h2>Kit Assembly & Installation</h2>
+
+            <p>Assembly and installation of supplied products for both indoor and outdoor use. This includes kitchen and bathroom units, flat-pack furniture, sheds, summerhouses, gazebos and pond kits.</p>
+
+            <p><a href="/installations">View Kit Assembly & Installation</a></p>
+
+            <h2>Laminate Flooring</h2>
+
+            <p>Laminate flooring installation for a range of rooms around the home, helping to update existing floors or complete a home improvement project.</p>
+
+            {/* <p><a href="/laminate-flooring">View Laminate Flooring Services</a></p> */}
+
+            <h2>Gutter Installation & Maintenance</h2>
+
+            <p>Gutter installation, repairs and cleaning to help keep rainwater drainage working as it should. Work includes both replacement and maintenance of existing guttering.</p>
+
+            <p><a href="/gutters">View Gutter Services</a></p>
+
+            <h2>Plasterboarding</h2>
+
+            <p>Plasterboard installation for internal walls and ceilings as part of home improvements, repairs and renovation projects.</p>
+
+            {/* <p><a href="/plasterboarding">View Plasterboarding Services</a></p> */}
+
+            <h2>Services in Warminster & Surrounding Areas</h2>
+
+            <p>Glenn The Handyman provides handyman, home improvement and property maintenance services in Warminster, Bath, Trowbridge, Westbury, Salisbury and the surrounding towns and villages.</p>
+
+            <p>I work directly with homeowners and landlords, providing straightforward quotations and clear communication throughout each job.</p>
+
+            <h2>Request a Quote</h2>
+
+            <p>Have a repair, installation or home improvement project in mind? Get in touch to discuss the work and arrange a quotation.</p>
+
+            <ContactCTA />
           </div>
         </div>
       </div>
