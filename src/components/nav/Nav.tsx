@@ -26,10 +26,6 @@ const links = [{
 }];
 
 function Navigation() {
-  const headersList = headers();
-  const unavaialbleFrance = headersList.get('host')!.includes('vueduvallon')
-  const filteredLinks = unavaialbleFrance ? links.filter(link => !link.unavailableFrance) : links;
-
   return (
     <Navbar
       expand="lg"
@@ -53,7 +49,7 @@ function Navigation() {
         <NavbarCollapse id="basic-navbar-nav">
           <Nav className="me-auto">
             {
-              filteredLinks.map(({ text, href }) =>
+              links.map(({ text, href }) =>
                 <NavLink
                   key={text}
                   className={styles.navbarText}
