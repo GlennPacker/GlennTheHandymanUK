@@ -1,0 +1,66 @@
+.navbar-toggler-icon {
+  color: white !important;
+}
+
+.navbar .navbar-toggler {
+  color: #9933CC !important;
+}
+
+.navbar .navbar-toggler:focus {
+  color: #ff4444;
+}
+
+.navbar .navbar-nav {
+  margin-left: auto;
+}
+
+.navbar-collapse {
+  flex: none;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.a {
+  text-decoration: none;
+  color: #09B564;
+}
+
+a {
+  text-decoration: none;
+  color: #09B564;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #09B564;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2rems;
+}
+
+h2 {
+  font-size: 1.7rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.2rem;
+}
+
+.pr-1 {
+  padding-right: 0.5rem;
+}
+.pr-2 {
+  padding-right: 1rem;
+}
+ 
+.navbar .container {
+  max-width: inherit;
+}

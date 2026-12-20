@@ -1,0 +1,120 @@
+.pageLayout {
+  margin-top: 3rem;
+  width: 90%;
+  max-width: 1620px;
+}
+
+.contentLayout {
+  display: grid;
+  grid-template-columns: auto 430px;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+
+@media (min-width: 1630px) {
+  .videoParaLayout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 1427px) {
+  .videoContainer {
+    display: block;
+    text-align: center;
+    margin: 2rem 0;
+  }
+}
+
+.beforeAndAfterGrid {
+  display: grid;
+  grid-template-columns: 220px;
+  gap: 10px;
+
+  height: 1130px;
+  overflow: hidden;
+}
+
+@media (max-width: 1450px) {
+  .beforeAndAfterGrid {
+    height: 1350px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .beforeAndAfterGrid {
+    height: 1580px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .beforeAndAfterGrid {
+    height: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    width: 430px;
+    height: 1581px;
+  }
+}
+
+@media (max-width: 850px) {
+  .contentLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.regulatoryNote {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.repointingFaq {
+  margin-bottom: 3rem;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faqItem {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+}
+
+.faqItem summary {
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqItem summary::after {
+  content: '+';
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.faqItem[open] summary::after {
+  content: '−';
+}
+
+.faqItem p {
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}

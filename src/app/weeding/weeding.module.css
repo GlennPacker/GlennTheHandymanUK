@@ -1,0 +1,87 @@
+.pageLayout {
+  margin-top: 3rem;
+  width: 90%;
+  max-width: 1620px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.gardenServiceContainer {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr auto;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 1150px) {
+  .videoDivLarge {
+    display: block;
+    float: right;
+  }
+
+  .videoDivSmall {
+    display: none;
+  }
+}
+
+@media (max-width: 1150px) {
+  .videoDivSmall {
+    display: flex;
+    justify-content: center;
+  }
+
+  .videoDivLarge {
+    display: none;
+  }
+}
+
+.gardeningImage {
+  width: 240px;
+  height: 240px;
+  object-fit: fill;
+  padding-right: 10px;
+}
+
+.gardenImageContainer {
+  max-height: 240px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.extraRow2,
+.extraRow {
+  display: none;
+}
+
+@media (max-width: 1000px) {
+  .extraRow {
+    display: block;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .extraRow2 {
+    display: block;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .extraRow2,
+  .extraRow {
+    display: none;
+  }
+
+  .gardenImageContainer {
+    max-height: inherit;
+  }
+
+  .gardenImageContainer img {
+    margin-bottom: 10px;
+    width: calc(100vw - 20px);
+    height: auto;
+  }
+}

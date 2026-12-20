@@ -1,0 +1,43 @@
+.pageLayout {
+  margin-top: 3rem;
+  width: 90%;
+  max-width: 1620px;
+}
+
+.serviceGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.cta {
+  width: fit-content;
+  text-decoration: none;
+  text-align: center;
+  display: block;
+  color: White;
+  background-color: #008000;
+}
+
+.caption {
+  padding-top:-10px;
+  color: #536b43;
+  padding-bottom: 1rem;
+}
+
+.cta div {
+  padding-top: 5px;
+}
+
+@media (max-width: 850px) {
+  .serviceGrid {
+    display: block;
+  }
+
+  .serviceGrid img {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+}

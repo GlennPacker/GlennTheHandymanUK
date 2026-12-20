@@ -1,0 +1,37 @@
+.pageLayout {
+  margin-top: 3rem;
+  width: 90%;
+  max-width: 1620px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.twoColumn {
+  display: grid;
+  gap: 4rem;
+  grid-template-columns: 1fr 190px;
+}
+
+.phone {
+  grid-area: phone;
+}
+
+.email {
+  grid-area: email;
+}
+
+.social {
+  grid-area: social;
+}
+
+.form {
+  grid-area: form;
+  margin-bottom: 2rem;
+}
+
+.contactDetailsGrid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: auto 1fr;
+}
