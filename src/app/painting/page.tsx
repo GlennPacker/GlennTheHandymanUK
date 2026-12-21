@@ -10,9 +10,9 @@ export const metadata: Metadata = {
   description: 'Interior and exterior painting services for homes and rental properties in Warminster, Bath, Trowbridge, Westbury and Salisbury.',
 }
 
-const gallery = [1, 2, 3, 4, 5, 6, 7, 8].map(i => ({
+const gallery = [4, 1, 'bedroom freshly painted', 'doors and woodwork', 2, 3, 'freshly painted', 5, 'hall stairs and landing', 8, 'painted livingroom', 'painted bedroom'].map(i => ({
   src: `/painting/${i}.jpg`,
-  alt: 'Painting'
+  alt: `Painting: ${i}`
 }));
 
 export default function PropertyServices() {
@@ -22,21 +22,14 @@ export default function PropertyServices() {
         <div className={`${styles.contentLayout} mx-auto`}>
           <div className={styles.layout}>
             <h1>Painting Services</h1>
-
             <h2>Interior & Exterior Painting</h2>
-
             <p>Looking to freshen up your home with a new coat of paint? Glenn The Handyman provides interior and exterior painting services for homeowners and landlords across the local area.</p>
-
             <p>Whether you want to repaint a single room, refresh tired walls and ceilings or give the outside of your property a new look, I can help with painting projects of different sizes.</p>
-
             <p>From initial preparation through to the final coat, I take care to achieve a neat, consistent finish and leave your home clean and tidy.</p>
 
             <h2>Interior Painting</h2>
-
             <p>A fresh coat of paint can make a real difference to the appearance of a room. I undertake interior painting projects throughout the home, including individual rooms, hallways, staircases and larger areas.</p>
-
             <p>Interior painting services include:</p>
-
             <ul>
               <li>Walls and ceilings</li>
               <li>Bedrooms and living rooms</li>
@@ -47,9 +40,7 @@ export default function PropertyServices() {
             </ul>
 
             <h2>Exterior Painting</h2>
-
             <p>Exterior painting helps keep the outside of your property looking presentable and well maintained. I undertake a range of exterior painting work, from refreshing existing painted surfaces to giving previously painted areas a new finish.</p>
-
             <p>Exterior painting services include:</p>
 
             <ul>
@@ -63,15 +54,12 @@ export default function PropertyServices() {
             <h2>Preparation & Woodwork Painting</h2>
 
             <p>Good preparation is an important part of achieving a satisfactory paint finish. Before painting, surfaces need to be assessed and prepared appropriately to help the paint adhere and produce an even result.</p>
-
             <p>Preparation can include filling minor imperfections, sanding, removing loose or flaking paint and applying suitable primers where required.</p>
-
             <p>I also undertake painting of interior and exterior woodwork, including doors, frames, skirting boards, window frames, fences and gates.</p>
 
             <h2>Painting Services for Homes & Rental Properties</h2>
 
             <p>Whether you are refreshing your own home, preparing a property for new tenants or simply catching up on some overdue painting, I can help with individual rooms and larger projects.</p>
-
             <p>I work directly with homeowners and landlords, providing a straightforward service from the initial enquiry through to completion.</p>
 
             <h2>Painting in Warminster & Surrounding Areas</h2>
