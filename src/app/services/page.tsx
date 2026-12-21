@@ -6,15 +6,20 @@ import { Metadata } from "next";
 
 const services = [
   {
-    href: '',
-    src: `/gates/gates category.jpg`,
-    alt: 'custom made gates',
-    title: 'Gates',
+    href: 'painting',
+    src: `/painting/painting.jpg`,
+    alt: 'painting',
+    title: 'Painting',
   }, {
-    href: 'gutters',
-    src: `/gutters/gutters category.jpg`,
-    alt: 'gutter cleaning and repairs',
-    title: 'Gutters'
+    href: 'flooring',
+    src: `/flooring/oak laminate.jpg`,
+    alt: 'flooring',
+    title: 'Flooring',
+  }, {
+    href: 'tiling',
+    src: `/tiling/tiling.jpg`,
+    alt: 'tiling',
+    title: 'Tiling',
   },
   {
     href: 'repointing',
@@ -23,10 +28,26 @@ const services = [
     title: 'Repointing',
   },
   {
+    href: '',
+    src: `/studwalls/studwall.jpg`,
+    alt: 'stud walls',
+    title: 'Stud walls',
+  }, {
+    href: 'gutters',
+    src: `/gutters/gutters category.jpg`,
+    alt: 'gutter cleaning and repairs',
+    title: 'Gutters'
+  },
+  {
     href: 'installations',
     src: `/installations/pool.jpg`,
     alt: 'kit and flatpack installations',
     title: 'Installations',
+  }, {
+    href: '',
+    src: `/gates/gates category.jpg`,
+    alt: 'custom made gates',
+    title: 'Gates',
   },
   {
     href: '',
@@ -34,27 +55,22 @@ const services = [
     alt: 'repairs',
     title: 'Repairs',
   },
+  // {
+  //   href: '',
+  //   src: `/dechetterie/déchèterie.jpg`,
+  //   alt: 'Tip Runs',
+  //   title: 'Tip Runs',
+  // },
   {
-    href: '',
-    src: `/studwalls/studwall.jpg`,
-    alt: 'stud walls',
-    title: 'Stud walls',
+    href: 'hedge-cutting',
+    src: `/gardening/hedge-cutting 2.png`,
+    alt: 'hedge cutting and pruning',
+    title: 'Hedge Cutting & Pruning',
   }, {
     href: 'weeding',
     src: `/gardening/weed-retardant and weeding.jpg`,
     alt: 'weeding',
     title: 'Weeds and Prevention',
-  },
-  {
-    href: '',
-    src: `/dechetterie/déchèterie.jpg`,
-    alt: 'Tip Runs',
-    title: 'Tip Runs',
-  }, {
-    href: 'hedge-cutting',
-    src: `/gardening/hedge-cutting 2.png`,
-    alt: 'hedge cutting and pruning',
-    title: 'Hedge Cutting & Pruning',
   }
 ];
 
