@@ -15,6 +15,12 @@
   position: absolute;
 }
 
+@media (max-width: 1000px) and (min-width: 400px) {
+  .navbarImage {
+    height: 50px;
+  }
+}
+
 @media (max-width: 400px) {
   .navbarImage {
     display: none;
