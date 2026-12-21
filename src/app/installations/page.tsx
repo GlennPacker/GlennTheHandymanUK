@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 const gallery = ['installations', 'pool', 'poly-tunnel'].map(i => ({
   src: `/installations/${i}.jpg`,
-  alt: 'Installation'
+  alt: `Installation {i}`
 }));
 
 export default function Gardening() {

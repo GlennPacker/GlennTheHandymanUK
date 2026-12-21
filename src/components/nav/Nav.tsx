@@ -5,25 +5,26 @@ import Navbar from 'react-bootstrap/Navbar';
 import styles from "./nav.module.css";
 import { headers } from 'next/headers';
 
-const links = [{
-  href: 'gutters',
-  text: 'Gutters',
-},
-{
-  href: '/painting',
-  text: 'Painting & Decorating'
-},
-{
-  href: '/tiling',
-  text: 'Tiling',
-},
-{
-  href: '/services',
-  text: 'More Services'
-}, {
-  href: '/contact',
-  text: 'Contact'
-}];
+const links = [
+  {
+    href: '/painting',
+    text: 'Painting & Decorating'
+  },
+  {
+    href: '/tiling',
+    text: 'Tiling',
+  },
+  {
+    href: '/flooring',
+    text: 'Flooring',
+  },
+  {
+    href: '/services',
+    text: 'More Services'
+  }, {
+    href: '/contact',
+    text: 'Contact'
+  }];
 
 function Navigation() {
   return (

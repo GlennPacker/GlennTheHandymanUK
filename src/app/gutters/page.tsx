@@ -2,7 +2,7 @@ import styles from "./page.module.css";
 import { BeforeAndAfter } from "@/components/beforeAndAfter/BeforeAndAfter";
 import Reviews from "@/components/reviews/Reviews";
 import { Metadata } from "next";
-
+import ContactCTA from "@/components/contactCTA/contactCTA";
 
 export const metadata: Metadata = {
   title: 'Gutter Cleaning, Repairs & Installation | Glenn The Handyman',
@@ -98,6 +98,8 @@ export default function Gutters() {
             <p>Need help with your gutters?</p>
 
             <p>Call Glenn The Handyman on <a href="tel:07568400965">07568 400965</a> or use the <a href="/contact">contact form</a> to get in touch and discuss the work you need doing.</p>
+
+            <ContactCTA />
           </div>
 
           <div className={styles.beforeAndAfterGrid}>
